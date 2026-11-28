@@ -5,6 +5,11 @@ Plugins, applets and wikis for [Lyrion Music Server](https://github.com/LMS-Comm
 # Plugins
 <br>
 
+> [!NOTE]
+> **Developers:** [List of plugins with an external API](https://github.com/AF-1/sobras/wiki/External-API-Overview)
+
+<br><br>
+
 ## 🟢 [Alternative Play Count](https://github.com/AF-1/lms-alternativeplaycount)
 ![Latest release version](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2FAF-1%2Fsobras%2Fmain%2Frepos%2Flms%2Fpublic.xml&cacheSeconds=1800&query=%2F%2F*%5Blocal-name()%3D'plugin'%20and%20%40name%3D'AlternativePlayCount'%5D%2F%40version&label=Latest%20Release) &nbsp;
 ![Min. LMS Version](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2FAF-1%2Fsobras%2Fmain%2Frepos%2Flms%2Fpublic.xml&cacheSeconds=172800&query=%2F%2F*%5Blocal-name()%3D'plugin'%20and%20%40name%3D'AlternativePlayCount'%5D%2F%40minTarget&label=Min.%20LMS%20Version%20Required&color=darkgreen) &nbsp;
