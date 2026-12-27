@@ -42,8 +42,8 @@ Plugins, applets and wikis for [Lyrion Music Server](https://github.com/LMS-Comm
 
 
 ## 🟢 [Custom Start Stop Times](https://github.com/AF-1/lms-customstartstoptimes)
-![Latest release](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2FAF-1%2Fsobras%2Fmain%2Frepos%2Flms%2Fpublic.xml&cacheSeconds=1800&query=%2F%2F*%5Blocal-name()%3D'plugin'%20and%20%40name%3D'CustomStartStopTimes'%5D%2F%40version&label=Latest%20Release) &nbsp;
-![Min. LMS Version](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2FAF-1%2Fsobras%2Fmain%2Frepos%2Flms%2Fpublic.xml&cacheSeconds=172800&query=%2F%2F*%5Blocal-name()%3D'plugin'%20and%20%40name%3D'CustomStartStopTimes'%5D%2F%40minTarget&label=Min.%20LMS%20Version%20Required&color=darkgreen)<br>
+![Latest release](https://raw.githubusercontent.com/AF-1/sobras/main/badges/CustomStartStopTimes/release.svg) &nbsp;
+![Min. LMS Version](https://raw.githubusercontent.com/AF-1/sobras/main/badges/CustomStartStopTimes/min-lms.svg)<br>
 > Skip unwanted parts of a song (e.g. annoying intros, silence at the end or in the middle).<br>
 
 ➔ [**More information**](https://github.com/AF-1/lms-customstartstoptimes)
